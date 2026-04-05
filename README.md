@@ -1,33 +1,52 @@
 # 🧬 DNA Forensic Backend
 
-> A backend system for DNA forensic analysis built using FastAPI and Docker.
+<p align="center">
+  <b>A powerful backend system for DNA forensic analysis</b><br>
+  Built with FastAPI ⚡ & Docker 🐳
+</p>
 
 ---
 
 ## ✨ Overview
 
-This project is designed to process and analyze DNA datasets.  
-It provides APIs to upload, manage, and match DNA profiles efficiently.
+🚀 This project is designed to **process and analyze DNA datasets** efficiently.  
+It provides robust APIs to **upload, manage, and match DNA profiles** with high performance.
 
 ---
 
 ## 🚀 Features
 
-✔️ FastAPI based backend  
-✔️ DNA data processing & matching  
-✔️ REST API support  
-✔️ Dockerized application  
-✔️ Scalable structure  
+✨ Modern backend powered by FastAPI  
+🧬 Advanced DNA data processing & matching  
+🔗 RESTful API architecture  
+🐳 Fully Dockerized setup  
+📈 Scalable and modular structure  
 
 ---
 
 ## 🛠️ Tech Stack
 
-- 🐍 Python  
-- ⚡ FastAPI  
-- 🐳 Docker  
-- 🚀 Uvicorn  
+<p align="center">
+
+| Technology | Description |
+|-----------|------------|
+| 🐍 Python | Core programming language |
+| ⚡ FastAPI | High-performance API framework |
+| 🐳 Docker | Containerization |
+| 🚀 Uvicorn | ASGI server |
+
+</p>
 
 ---
 
 ## 📂 Project Structure
+
+```bash
+Forenic-DNA-Analysis/
+│── app/                # Main application code
+│── routes/             # API endpoints
+│── models/             # Data models
+│── services/           # Business logic
+│── Dockerfile          # Docker configuration
+│── requirements.txt    # Dependencies
+│── main.py             # Entry point
