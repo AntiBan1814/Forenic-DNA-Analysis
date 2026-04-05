@@ -55,7 +55,10 @@ Forenic-DNA-Analysis/
 
 ⚙️ Installation & Usage
 
-# 🔽 Clone Repository
+
+### 🔽 Clone Repository
+
+```bash
 git clone https://github.com/AntiBan1814/Forenic-DNA-Analysis.git
 cd Forenic-DNA-Analysis
 
