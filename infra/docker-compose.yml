@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    container_name: dna_pg
+    platform: linux/arm64
+    environment:
+      POSTGRES_USER: dna_admin
+      POSTGRES_PASSWORD: dna_pass
+      POSTGRES_DB: dna_forensics
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d
+volumes:
+  pgdata:
+
