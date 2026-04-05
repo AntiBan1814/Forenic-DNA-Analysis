@@ -50,3 +50,31 @@ Forenic-DNA-Analysis/
 │── Dockerfile          # Docker configuration
 │── requirements.txt    # Dependencies
 │── main.py             # Entry point
+
+
+
+⚙️ Installation & Usage
+
+# 🔽 Clone Repository
+git clone https://github.com/AntiBan1814/Forenic-DNA-Analysis.git
+cd Forenic-DNA-Analysis
+
+# 🐍 Run Locally (Without Docker)
+pip install -r requirements.txt
+uvicorn main:app --reload
+
+# 🐳 Run Using Docker
+docker build -t dna-backend .
+docker run -p 8000:8000 dna-backend
+
+
+👨‍💻 Author
+<p align="center"> <b>Sangam Raj</b><br> 💡 Passionate about AI • Security • Backend Systems<br> 🔗 https://github.com/AntiBan1814 </p>
+
+
+
+📜 License
+MIT License © 2026 Sangam Raj
+
+
+---
